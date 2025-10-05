@@ -4,10 +4,10 @@ from telegram.ext import Updater, CommandHandler, CallbackQueryHandler, Callback
 from telegram.error import BadRequest
 
 # 🔹 Config (apne values dalna)
-TOKEN = "8260784970:AAFy5bwa_NyrrszjQ6XdWQgj4TwU15BJ0IQ"   
+TOKEN = os.environ.get("8260784970:AAFy5bwa_NyrrszjQ6XdWQgj4TwU15BJ0IQ")   
 TELEGRAM_CHANNEL = "https://t.me/giveawayxlink"     
 YOUTUBE_LINK = "https://youtube.com/@phantomztutorial?si=A-VXRGtRzCdK6fwv"   
-OWNER_ID = 8358687728                 
+OWNER_ID = int(os.environ.get("OWNER_ID", "8358687728"))                
 
 logging.basicConfig(level=logging.INFO)
 
